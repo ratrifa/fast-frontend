@@ -1,0 +1,107 @@
+.wrap {
+  padding: 48px 0 110px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.cardTitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.cardTitle h2 {
+  font-size: 20px;
+}
+
+.detailList {
+  margin: 0;
+  display: grid;
+  gap: 12px;
+  font-size: 15px;
+}
+
+.detailList dt {
+  font-weight: 700;
+}
+
+.detailList dd {
+  margin: 2px 0 0;
+  color: var(--color-text-secondary);
+}
+
+.refCode {
+  font-family: var(--font-mono);
+  font-size: 17px;
+  letter-spacing: 0.04em;
+}
+
+.education {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.education li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--color-line-editorial);
+  background: var(--color-surface-subtle);
+  font-size: 14px;
+}
+
+.education strong {
+  display: block;
+}
+
+.education span {
+  display: block;
+  margin-top: 2px;
+  color: var(--color-text-muted);
+}
+
+.eduYear {
+  flex: none;
+  color: var(--color-text-muted);
+  font-weight: 700;
+}
+
+.cardFoot {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-line-editorial);
+}
+
+.note {
+  margin-top: 14px;
+  color: var(--color-text-muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.fullRow {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 850px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .wrap {
+    padding: 40px 0 75px;
+  }
+}
